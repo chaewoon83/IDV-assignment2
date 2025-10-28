@@ -3,7 +3,6 @@ function createTable() {
 
     const svgTexts = [diving, pants, map, sailboat, parasol, medicine, bankcard, bbq, rail, camera];
 
-    // 2) 변형 목록
     const features = [
     { name: 'Original', transform: '' },
     { name: 'Left-right mirrored', transform: 'translate(1024,0) scale(-1,1)' },
@@ -42,7 +41,6 @@ function createTable() {
 
             if (f.transform) g.setAttribute('transform', f.transform);
             if (f.filter) svg.style.filter = f.filter;
-
 
             const serializer = new XMLSerializer();
             const modified = serializer.serializeToString(svg);
